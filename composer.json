@@ -1,0 +1,8 @@
+{
+  "name": "digikala-skeleton",
+  "description": "Skeleton for themeable Laravel + Vue shop (placeholder).",
+  "require": {
+    "php": ">=8.1",
+    "laravel/framework": "^10.0"
+  }
+}
